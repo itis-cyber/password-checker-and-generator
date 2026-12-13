@@ -42,7 +42,7 @@ backdrop-filter: blur(10px);
 }
 </style>
 """, unsafe_allow_html=True)
-Render background animation elements
+#Render background animation elements
 st.markdown('<div class="falling-element" style="left: 10%;">❄️</div>', unsafe_allow_html=True)
 st.markdown('<div class="falling-element" style="left: 25%; animation-duration: 12s;">🌸</div>', unsafe_allow_html=True)
 st.markdown('<div class="falling-element" style="left: 45%; animation-duration: 8s;">❄️</div>', unsafe_allow_html=True)
