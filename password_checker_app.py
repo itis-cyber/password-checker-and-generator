@@ -5,7 +5,7 @@ import string
 import hashlib
 import requests
 from typing import List, Optional, Tuple
-Page configuration
+#Page configuration
 st.set_page_config(
 page_title="Password Strength & Breach Checker",
 layout="wide",
