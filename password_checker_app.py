@@ -48,7 +48,7 @@ st.markdown('<div class="falling-element" style="left: 25%; animation-duration: 
 st.markdown('<div class="falling-element" style="left: 45%; animation-duration: 8s;">❄️</div>', unsafe_allow_html=True)
 st.markdown('<div class="falling-element" style="left: 70%; animation-duration: 14s;">🌸</div>', unsafe_allow_html=True)
 st.markdown('<div class="falling-element" style="left: 85%; animation-duration: 9s;">❄️</div>', unsafe_allow_html=True)
-Welcome Screen Section
+#Welcome Screen Section
 with st.container():
 st.markdown("""
 <div class="welcome-banner">
