@@ -50,7 +50,7 @@ st.markdown('<div class="falling-element" style="left: 70%; animation-duration: 
 st.markdown('<div class="falling-element" style="left: 85%; animation-duration: 9s;">❄️</div>', unsafe_allow_html=True)
 #Welcome Screen Section
 with st.container():
-st.markdown("""
+    st.markdown("""
 <div class="welcome-banner">
 <h1 style="color: #38bdf8;">Welcome to Password Strength & Breach Checker</h1>
 <p style="font-size: 1.2rem; color: #94a3b8;">Real-time entropy estimation, pattern analysis, and privacy-preserving breach detection</p>
