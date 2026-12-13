@@ -14,35 +14,93 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-# Custom CSS for animated background and styling
+# Custom CSS for light leaf-green theme with high-contrast bold dark text
 st.markdown(
     """
 <style>
 @keyframes fall {
-    0% { transform: translateY(-10%) rotate(0deg); opacity: 0.8; }
+    0% { transform: translateY(-10%) rotate(0deg); opacity: 0.7; }
     100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
 }
 .falling-element {
     position: fixed;
     top: -10%;
-    color: rgba(255, 255, 255, 0.4);
+    color: rgba(27, 94, 32, 0.45);
     pointer-events: none;
     animation: fall 10s linear infinite;
     font-size: 20px;
     z-index: 0;
 }
 .stApp {
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
-    color: white;
+    background: linear-gradient(135deg, #e8f5e9 0%, #dcedc8 50%, #c8e6c9 100%);
+    color: #0d2614;
 }
+/* Ensure all headings, paragraphs, labels, captions, and metrics stay dark and readable */
+.stApp h1, .stApp h2, .stApp h3, .stApp h4,
+.stApp p, .stApp li, .stApp label,
+[data-testid="stWidgetLabel"] p,
+[data-testid="stCaptionContainer"] p,
+[data-testid="stMetricLabel"] p,
+[data-testid="stMetricValue"] {
+    color: #0d2614 !important;
+    font-weight: 600 !important;
+}
+.stApp h1, .stApp h2, .stApp h3, [data-testid="stMetricValue"] {
+    font-weight: 800 !important;
+}
+/* High-contrast welcome banner */
 .welcome-banner {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 3rem;
+    background: rgba(255, 255, 255, 0.88);
+    border: 2px solid #2e7d32;
+    padding: 2.5rem;
     border-radius: 20px;
     text-align: center;
     margin-bottom: 2rem;
-    backdrop-filter: blur(10px);
+    box-shadow: 0 6px 20px rgba(27, 94, 32, 0.12);
+}
+.welcome-banner h1 {
+    color: #1b5e20 !important;
+    font-weight: 800 !important;
+}
+.welcome-banner p {
+    color: #143d22 !important;
+    font-weight: 600 !important;
+}
+/* Tabs styling */
+button[data-baseweb="tab"] p {
+    color: #0d2614 !important;
+    font-weight: 700 !important;
+    font-size: 1.05rem !important;
+}
+/* Text input readability */
+input[type="text"], input[type="password"] {
+    background-color: #ffffff !important;
+    color: #0d2614 !important;
+    font-weight: 600 !important;
+    border: 2px solid #2e7d32 !important;
+    border-radius: 8px !important;
+}
+/* Primary buttons */
+div.stButton > button {
+    background-color: #1b5e20 !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.55rem 1.25rem !important;
+}
+div.stButton > button p {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+div.stButton > button:hover {
+    background-color: #144a18 !important;
+}
+/* Code block readability for generated password */
+[data-testid="stCode"] code {
+    color: #0d2614 !important;
+    background-color: #ffffff !important;
+    font-weight: 700 !important;
 }
 </style>
 """,
@@ -50,20 +108,20 @@ st.markdown(
 )
 
 # Render background animation elements
-st.markdown('<div class="falling-element" style="left: 10%;">❄️</div>', unsafe_allow_html=True)
+st.markdown('<div class="falling-element" style="left: 10%;">🍃</div>', unsafe_allow_html=True)
 st.markdown('<div class="falling-element" style="left: 25%; animation-duration: 12s;">🌸</div>', unsafe_allow_html=True)
-st.markdown('<div class="falling-element" style="left: 45%; animation-duration: 8s;">❄️</div>', unsafe_allow_html=True)
+st.markdown('<div class="falling-element" style="left: 45%; animation-duration: 8s;">🍃</div>', unsafe_allow_html=True)
 st.markdown('<div class="falling-element" style="left: 70%; animation-duration: 14s;">🌸</div>', unsafe_allow_html=True)
-st.markdown('<div class="falling-element" style="left: 85%; animation-duration: 9s;">❄️</div>', unsafe_allow_html=True)
+st.markdown('<div class="falling-element" style="left: 85%; animation-duration: 9s;">🍃</div>', unsafe_allow_html=True)
 
 # Welcome Screen Section
 with st.container():
     st.markdown(
         """
 <div class="welcome-banner">
-    <h1 style="color: #38bdf8;">Welcome to Password Strength & Breach Checker</h1>
-    <p style="font-size: 1.2rem; color: #94a3b8;">Real-time entropy estimation, pattern analysis, and privacy-preserving breach detection</p>
-    <p style="font-weight: bold; color: #38bdf8; margin-top: 20px;">Made by FGIETians</p>
+    <h1>Welcome to Password Strength & Breach Checker</h1>
+    <p style="font-size: 1.2rem;">Real-time entropy estimation, pattern analysis, and privacy-preserving breach detection</p>
+    <p style="font-weight: 800; color: #1b5e20; margin-top: 20px; font-size: 1.1rem;">Made by FGIETians</p>
 </div>
 """,
         unsafe_allow_html=True,
