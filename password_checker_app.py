@@ -11,7 +11,7 @@ page_title="Password Strength & Breach Checker",
 layout="wide",
 initial_sidebar_state="collapsed"
 )
-Custom CSS for animated background and styling
+#Custom CSS for animated background and styling
 st.markdown("""
 <style>
 @keyframes fall {
